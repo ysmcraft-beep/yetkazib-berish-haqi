@@ -1,9 +1,5 @@
 # Xarid summasiga qarab yetkazib berish haqi
 
-100000 dan kam xaridga 10 foiz yetkazib berish haqi qoshadi, aks holda bepul.
+Kamida 100000 summali xarid uchun yetkazib berish bepul, aks holda 10 foiz haq olinadi.
 
-## Ishga tushirish
-
-``powershell
-py .\03_yetkazib_berish.py
-``n
+Ishga tushirish: py .\03_yetkazib_berish.py
