@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="03_yetkazib_berish"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Xarid summasiga qarab yetkazib berish haqi"/>
+        <attribute name="saved" value="2026-12-13 23:10:00 "/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="xarid, yetkazibBerish, yakuniy" type="Real" array="False" size=""/>
+            <output expression="&quot;Xarid summasini kiriting:&quot;" newline="True"/>
+            <input variable="xarid"/>
+            <if expression="xarid &gt;= 100000">
+                <then>
+                    <assign variable="yetkazibBerish" expression="0"/>
+                    <output expression="&quot;Yetkazib berish bepul&quot;" newline="True"/>
+                </then>
+                <else>
+                    <assign variable="yetkazibBerish" expression="xarid * 0.10"/>
+                    <output expression="&quot;Yetkazib berish haqi: &quot; &amp; yetkazibBerish" newline="True"/>
+                </else>
+            </if>
+            <assign variable="yakuniy" expression="xarid + yetkazibBerish"/>
+            <output expression="&quot;Jami summa: &quot; &amp; yakuniy" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
